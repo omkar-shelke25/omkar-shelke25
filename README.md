@@ -1,11 +1,10 @@
 # Hi, I'm Omkar Shelke
 
-Kubernetes application developer at Infosys in Pune, India. I build and run cloud native platforms on GKE, OpenShift, and Rancher RKE2, and I write hands-on Kubernetes labs for other engineers.
+Kubernetes developer based in Pune, India. I build and run cloud native platforms on GKE, OpenShift, and Rancher RKE2, and I write hands-on Kubernetes labs for other engineers.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omkar-shelke-2503s/)
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Omkara25)
 [![iximiuz Labs](https://img.shields.io/badge/iximiuz_Labs-114_challenges-326CE5?style=flat-square&logo=kubernetes&logoColor=white)](https://labs.iximiuz.com/a/omkar-shelke)
-[![Killercoda](https://img.shields.io/badge/Killercoda-70%2B_labs-FF6B35?style=flat-square&logo=kubernetes&logoColor=white)](https://killercoda.com/omkar-shelke25)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:omkarshelke1125@gmail.com)
 
 ## What I work on
@@ -21,8 +20,7 @@ Currently learning eBPF, Cilium, and preparing for CKS.
 
 ## Teaching Kubernetes
 
-- **[iximiuz Labs](https://labs.iximiuz.com/a/omkar-shelke)** - 114 challenges, a learning roadmap, and custom playgrounds
-- **[Killercoda](https://killercoda.com/omkar-shelke25)** - 70+ exam-style scenarios for CKA and CKAD
+I write hands-on challenges for [iximiuz Labs](https://labs.iximiuz.com/a/omkar-shelke): 114 challenges so far, plus a learning roadmap and custom playgrounds.
 
 ## Featured projects
 
