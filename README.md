@@ -1,6 +1,6 @@
 # Hi, I'm Omkar Shelke
 
-Cloud analyst at Accenture in Pune, India. I build and run cloud native platforms on GKE, OpenShift, and Rancher RKE2, and I write hands-on Kubernetes labs for other engineers.
+Cloud analyst at Accenture in Pune, India. I run virtual machines on Kubernetes with KubeVirt on GKE, and I write hands-on Kubernetes labs for other engineers.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omkar-shelke-2503s/)
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Omkara25)
@@ -9,12 +9,19 @@ Cloud analyst at Accenture in Pune, India. I build and run cloud native platform
 
 ## What I work on
 
-- **Kubernetes platforms** - cluster design and operations on GKE, OpenShift, and Rancher RKE2
+- **GKE** - running and operating Kubernetes clusters on Google Cloud
+- **KubeVirt** - running virtual machines next to containers on Kubernetes
+- **Golden VM images** - building and maintaining base images for KubeVirt virtual machines
+- **NATS** - messaging and streaming between services
+- **PostgreSQL** - running and managing databases for platform workloads
+
+## Also experienced with
+
 - **GitOps and CI/CD** - Argo CD, Helm, GitHub Actions, and GitLab CI
 - **Traffic and security** - Istio, Kong, NGINX, RBAC, NetworkPolicies, and admission control
 - **Observability** - Prometheus, Grafana, and Loki
 - **Infrastructure as code** - Terraform and OpenTofu on Google Cloud and AWS
-- **Virtualization on Kubernetes** - KubeVirt on K3s, GKE, EKS, and AKS
+- **Other Kubernetes platforms** - OpenShift and Rancher RKE2
 
 Currently learning eBPF, Cilium, and preparing for CKS.
 
@@ -35,6 +42,10 @@ I write hands-on challenges for [iximiuz Labs](https://labs.iximiuz.com/a/omkar-
 ## Tech stack
 
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![GKE](https://img.shields.io/badge/GKE-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![KubeVirt](https://img.shields.io/badge/KubeVirt-00AAB2?style=flat-square&logo=kubernetes&logoColor=white)
+![NATS](https://img.shields.io/badge/NATS-27AAE1?style=flat-square&logo=natsdotio&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white)
 ![Rancher](https://img.shields.io/badge/Rancher-0075A8?style=flat-square&logo=rancher&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
