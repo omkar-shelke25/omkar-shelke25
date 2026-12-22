@@ -14,6 +14,7 @@ Cloud analyst at Accenture in Pune, India. I run virtual machines on Kubernetes 
 - **Golden VM images** - building and maintaining base images for KubeVirt virtual machines
 - **NATS** - messaging and streaming between services
 - **PostgreSQL** - running and managing databases for platform workloads
+- **Certificates and secrets** - managing TLS certificates with Certificate Manager and application secrets with Secret Manager on Google Cloud
 
 ## Also experienced with
 
@@ -46,6 +47,8 @@ I write hands-on challenges for [iximiuz Labs](https://labs.iximiuz.com/a/omkar-
 ![KubeVirt](https://img.shields.io/badge/KubeVirt-00AAB2?style=flat-square&logo=kubernetes&logoColor=white)
 ![NATS](https://img.shields.io/badge/NATS-27AAE1?style=flat-square&logo=natsdotio&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Certificate Manager](https://img.shields.io/badge/Certificate_Manager-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Secret Manager](https://img.shields.io/badge/Secret_Manager-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white)
 ![Rancher](https://img.shields.io/badge/Rancher-0075A8?style=flat-square&logo=rancher&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
