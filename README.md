@@ -1,6 +1,6 @@
 # Hi, I'm Omkar Shelke
 
-Kubernetes developer based in Pune, India. I build and run cloud native platforms on GKE, OpenShift, and Rancher RKE2, and I write hands-on Kubernetes labs for other engineers.
+Cloud analyst at Accenture in Pune, India. I build and run cloud native platforms on GKE, OpenShift, and Rancher RKE2, and I write hands-on Kubernetes labs for other engineers.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omkar-shelke-2503s/)
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Omkara25)
