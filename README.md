@@ -22,7 +22,7 @@ Currently learning eBPF, Cilium, and preparing for CKS.
 ## Teaching Kubernetes
 
 - **[iximiuz Labs](https://labs.iximiuz.com/a/omkar-shelke)** - 114 challenges, a learning roadmap, and custom playgrounds
-- **[Killercoda](https://killercoda.com/omkar-shelke25)** - 70+ exam-style scenarios for CKA and CKAD, with sources in [ckad-killercoda](https://github.com/omkar-shelke25/ckad-killercoda) and [cka-killercoda](https://github.com/omkar-shelke25/cka-killercoda)
+- **[Killercoda](https://killercoda.com/omkar-shelke25)** - 70+ exam-style scenarios for CKA and CKAD
 
 ## Featured projects
 
