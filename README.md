@@ -1,177 +1,61 @@
-# Hey there! 👋 I'm Omkar Shelke
+# Hi, I'm Omkar Shelke
 
-<div align="center">
-  
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=326CE5&center=true&vCenter=true&width=600&lines=Kubernetes+Developer;CKAD+Certified;Cloud+Native+Enthusiast;Open+Source+Contributor)](https://git.io/typing-svg)
+Kubernetes application developer at Infosys in Pune, India. I build and run cloud native platforms on GKE, OpenShift, and Rancher RKE2, and I write hands-on Kubernetes labs for other engineers.
 
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omkar-shelke-2503s/)
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Omkara25)
+[![iximiuz Labs](https://img.shields.io/badge/iximiuz_Labs-114_challenges-326CE5?style=flat-square&logo=kubernetes&logoColor=white)](https://labs.iximiuz.com/a/omkar-shelke)
+[![Killercoda](https://img.shields.io/badge/Killercoda-70%2B_labs-FF6B35?style=flat-square&logo=kubernetes&logoColor=white)](https://killercoda.com/omkar-shelke25)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:omkarshelke1125@gmail.com)
 
-<div align="center">
-  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/omkar-shelke-2503s)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omkarshelke1125@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/omkara_25)
-[![X](https://img.shields.io/badge/X-black.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/omkara25)
-[![Killercoda](https://img.shields.io/badge/Killercoda-70%2B_Labs-FF6B35?style=for-the-badge&logo=kubernetes&logoColor=white)](https://killercoda.com/omkar-shelke25)
-![Profile Views](https://komarev.com/ghpvc/?username=omkar-shelke25&color=326ce5&style=for-the-badge)
+## What I work on
 
-</div>
+- **Kubernetes platforms** - cluster design and operations on GKE, OpenShift, and Rancher RKE2
+- **GitOps and CI/CD** - Argo CD, Helm, GitHub Actions, and GitLab CI
+- **Traffic and security** - Istio, Kong, NGINX, RBAC, NetworkPolicies, and admission control
+- **Observability** - Prometheus, Grafana, and Loki
+- **Infrastructure as code** - Terraform and OpenTofu on Google Cloud and AWS
+- **Virtualization on Kubernetes** - KubeVirt on K3s, GKE, EKS, and AKS
 
----
+Currently learning eBPF, Cilium, and preparing for CKS.
 
-## 🚀 About Me
+## Teaching Kubernetes
 
-```bash
-$ cat profile.yaml
-```
+- **[iximiuz Labs](https://labs.iximiuz.com/a/omkar-shelke)** - 114 challenges, a learning roadmap, and custom playgrounds
+- **[Killercoda](https://killercoda.com/omkar-shelke25)** - 70+ exam-style scenarios for CKA and CKAD, with sources in [ckad-killercoda](https://github.com/omkar-shelke25/ckad-killercoda) and [cka-killercoda](https://github.com/omkar-shelke25/cka-killercoda)
 
-```yaml
-apiVersion: v1
-kind: Developer
-metadata:
-  name: "Omkar Shelke 👨‍💻"
-  labels:
-    role: "Kubernetes Developer 🧩"
-    certification: "CKAD Certified 🎓"
-    location: "Pune, India 📍"
-spec:
-  company: "Infosys 🏢"
-  experience: "3+ Years in Cloud Native ☁️"
-  skills:
-    - "Kubernetes & Container Orchestration 🚢"
-    - "Cloud Native Application Deployment ☁️📦"
-    - "CI/CD Pipeline Automation 🔄"
-    - "GitOps with ArgoCD & Flux 🚀"
-    - "Service Mesh (Istio/Linkerd) & API Gateways 🌐"
-    - "Observability: Prometheus + Grafana + Loki 📊"
-    - "Helm Chart Development & Management ⛵"
-    - "Infrastructure as Code (Terraform) 🏗️"
-  currentlyLearning:
-    - "CKA & CKS Certifications 🎯"
-    - "eBPF & Cilium Deep Dive 🐝"
-  funFact: "Writes YAML in sleep 😴"
-```
+## Featured projects
 
----
+| Project | What it does |
+|---------|--------------|
+| [admission-webhook-no-latest](https://github.com/omkar-shelke25/admission-webhook-no-latest) | A Go validating admission webhook that rejects Pods using `:latest` or untagged images. It ships as a Helm chart with signed images and an SBOM. |
+| [kubevirt-cloud-quickstart](https://github.com/omkar-shelke25/kubevirt-cloud-quickstart) | Runs KubeVirt VMs on GKE, EKS, and AKS with patched manifests and nested virtualization setup. |
+| [iximiuz-kubevirt-playground](https://github.com/omkar-shelke25/iximiuz-kubevirt-playground) | A multi-node K3s cluster with KubeVirt preinstalled, built as iximiuz Labs rootfs images. |
+| [iximiuz-rust-playground](https://github.com/omkar-shelke25/iximiuz-rust-playground) | A ready-to-use Rust development environment with all toolchains, VS Code, and a debugger. |
+| [Helm-Istio-Microservice-App-deploy](https://github.com/omkar-shelke25/Helm-Istio-Microservice-App-deploy) | Deploys a microservice app with Helm charts and the Istio service mesh. |
 
-## 💼 What I Do
+## Tech stack
 
-🔹 **Kubernetes Architecture & Operations** - Design and manage production-grade K8s clusters on GKE and Rancher RKE2  
-🔹 **CI/CD Automation** - Build deployment pipelines with GitOps using ArgoCD and Helm  
-🔹 **Service Mesh & API Gateways** - Configure Istio, Kong, and NGINX for traffic management and security  
-🔹 **Observability** - Implement monitoring and alerting with Prometheus and Grafana  
-🔹 **Security & Compliance** - Implement RBAC, NetworkPolicies, and security best practices  
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white)
+![Rancher](https://img.shields.io/badge/Rancher-0075A8?style=flat-square&logo=rancher&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
+![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
+![Istio](https://img.shields.io/badge/Istio-466BB0?style=flat-square&logo=istio&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
----
+## Certifications
 
-## 🛠️ Tech Stack
-
-```diff
-$ kubectl get skills --all-namespaces
-```
-
-<div align="center">
-
-### ☸️ Container Orchestration & Cloud Native
-![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
-![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=for-the-badge&logo=redhatopenshift&logoColor=white)
-![Rancher](https://img.shields.io/badge/rancher-%230075A8.svg?style=for-the-badge&logo=rancher&logoColor=white)
-
-### ☁️ Cloud Platforms
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-
-### 🔄 CI/CD & GitOps
-![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
-![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-
-### 🌐 Service Mesh & API Gateways
-![Istio](https://img.shields.io/badge/Istio-466BB0?style=for-the-badge&logo=istio&logoColor=white)
-![Kong](https://img.shields.io/badge/Kong-003459?style=for-the-badge&logo=kong&logoColor=white)
-![NGINX](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
-
-### 📊 Monitoring & Observability
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white)
-
-### 💻 Programming & Scripting
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Bash](https://img.shields.io/badge/bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![YAML](https://img.shields.io/badge/yaml-%23ffffff.svg?style=for-the-badge&logo=yaml&logoColor=151515)
-
-</div>
-
----
-## 📊 GitHub Stats
-
-<div align="center">
-  
-
-![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=omkar-shelke25&theme=vision-friendly-dark&hide_border=false)
-
-
-</div>
-
----
-
-## 🎓 Certifications
-
-<div align="center">
-
-| Certification | Issuer | Badge |
-|--------------|--------|-------|
-| **Certified Kubernetes Application Developer (CKAD)** | CNCF/Linux Foundation | ✅ |
-| **Associate Cloud Engineer** | Google Cloud | ✅ |
-| **OpenShift Delivery Practitioner** | Red Hat | ✅ |
-
-</div>
-
----
-
-## 🌟 Community Contributions
-
-### 📚 Killercoda Labs - 70+ Hands-On Kubernetes Scenarios
-
-I've created **70+ interactive Kubernetes labs** on Killercoda to help developers prepare for CKAD certification and master Kubernetes concepts through hands-on practice.
-
-**👉 [Check out my labs](https://killercoda.com/omkar-shelke25)**
-
-**What you'll learn:**
-- Core Kubernetes concepts (Pods, Deployments, Services)
-- Advanced workloads (StatefulSets, DaemonSets, Jobs, CronJobs)
-- Configuration management (ConfigMaps, Secrets)
-- Storage (PV, PVC, StorageClasses)
-- Networking (Ingress, NetworkPolicies)
-- Security (RBAC, ServiceAccounts, SecurityContext)
-- Troubleshooting and debugging techniques
-
-Each lab includes:
-- Real Kubernetes cluster environment
-- Step-by-step challenges
-- Practical, exam-style scenarios
-- Immediate feedback on your work
-
-> *"Learning by doing is the best way to master Kubernetes!"*
-
----
-
-<div align="center">
-
-### 💭 Favorite Quote
-
-*"In the world of Kubernetes, every deployment is a lesson, every failure is an opportunity to learn, and every successful rollout is a victory worth celebrating."*
-
----
-
-[![](https://visitcount.itsvg.in/api?id=omkar-shelke25&icon=4&color=0)](https://visitcount.itsvg.in)
-
-⭐️ From [omkar-shelke25](https://github.com/omkar-shelke25) | Made with ❤️ and ☸️
-
-</div>
+- Certified Kubernetes Administrator (CKA) - CNCF
+- Certified Kubernetes Application Developer (CKAD) - CNCF
+- Google Cloud Associate Cloud Engineer
+- Red Hat OpenShift Delivery Practitioner
